@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "lucky:fluff"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "lucky:fluff"
+      }
+    ]
+  }
+}

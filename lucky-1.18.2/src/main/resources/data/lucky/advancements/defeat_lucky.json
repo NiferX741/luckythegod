@@ -1,0 +1,28 @@
+{
+  "parent": "lucky:summon_lucky",
+  "display": {
+    "icon": {
+      "item": "lucky:collar"
+    },
+    "title": {
+      "translate": "advancements.lucky.defeat.title"
+    },
+    "description": {
+      "translate": "advancements.lucky.defeat.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "lucky:lucky"
+        }
+      }
+    }
+  },
+  "requirements": [["killed"]]
+}

@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="MIT"
+
+[[mods]]
+modId="lucky"
+version="1.3.3"
+displayName="Lucky"
+logoFile="logo.png"
+authors="NiferX"
+description='''Lucky, un spitz nain blanc, entre en combat de boss.
+Battez-le, rappelez-le, et portez sa fourrure.'''
+
+[[dependencies.lucky]]
+    modId="forge"
+    mandatory=true
+    versionRange="[66,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.lucky]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[26.3,26.4,)"
+    ordering="NONE"
+    side="BOTH"

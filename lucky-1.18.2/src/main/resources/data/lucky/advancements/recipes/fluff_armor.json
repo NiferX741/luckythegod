@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "lucky:fluff_helmet",
+      "lucky:fluff_chestplate",
+      "lucky:fluff_leggings",
+      "lucky:fluff_boots"
+    ]
+  },
+  "criteria": {
+    "has_fluff": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{ "items": ["lucky:fluff"] }]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "lucky:fluff_helmet"
+      }
+    }
+  },
+  "requirements": [["has_fluff", "has_the_recipe"]]
+}

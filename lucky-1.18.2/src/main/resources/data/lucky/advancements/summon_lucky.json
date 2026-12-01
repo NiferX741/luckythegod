@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "item": "lucky:whistle"
+    },
+    "title": {
+      "translate": "advancements.lucky.summon.title"
+    },
+    "description": {
+      "translate": "advancements.lucky.summon.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "whistle": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": ["lucky:whistle"]
+        }
+      }
+    }
+  },
+  "requirements": [["whistle"]]
+}

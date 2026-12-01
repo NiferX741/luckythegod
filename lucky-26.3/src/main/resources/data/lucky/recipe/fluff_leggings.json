@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "lucky_fluff_armor",
+  "pattern": [
+    "FFF",
+    "F F",
+    "F F"
+  ],
+  "key": {
+    "F": "lucky:fluff"
+  },
+  "result": {
+    "id": "lucky:fluff_leggings",
+    "count": 1
+  }
+}

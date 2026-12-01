@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "lucky:lucky_statue",
+  "step": "surface_structures"
+}

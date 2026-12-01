@@ -1,0 +1,11 @@
+{
+  "lucky_boss": {
+    "subtitle": "subtitles.lucky.boss",
+    "sounds": [
+      {
+        "name": "lucky:lucky_boss",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  I",
+    " IG",
+    "B  "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:gold_nugget",
+    "B": "minecraft:bone"
+  },
+  "result": {
+    "id": "lucky:whistle",
+    "count": 1
+  }
+}
